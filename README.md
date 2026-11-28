@@ -1,49 +1,41 @@
 <h1 align="center">Hi 👋, I'm Appala Srinivas Tanakala</h1>
 
----
 <h3 align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag" width="24" height="18" style="vertical-align:middle;" />
-  🚀 <b>Data Scientist</b> | 🧠 <b>AI + FinTech Explorer</b> | 🛠️ <b>Streamlit Dev on GitHub</b> | 🌊 <b><a href="https://www.google.com/maps/place/Visakhapatnam,+Andhra+Pradesh,+India/" target="_blank" style="text-decoration: none; color: inherit;">Visakhapatnam</a></b>
+  <img src="https://wikimedia.org" alt="India Flag" width="24" height="18" style="vertical-align:middle;" />
+  🚀 <b>Senior AI/ML & GenAI Engineer</b> | 🧠 <b>Agentic AI + FinTech Architect</b> | 🌊 <b><a href="https://google.com" target="_blank" style="text-decoration: none; color: inherit;">Visakhapatnam, India</a></b>
 </h3>
 
 ---
 
-### 💖 [Sponsor Me](https://github.com/sponsors/SRINIVASTA)
-
 ### 💖 Support My Work
-
-☕ If my code saved you time or solved a problem for you, feel free to buy me a coffee! You can support my work via [GitHub Sponsors](https://github.com/sponsors/SRINIVASTA). Thank you for your kindness!
-
+* ☕ Sponsor via [GitHub Sponsors](https://github.com)
 
 ---
 
 ### 🧑‍💼 About Me
-
-- 🎓 **4+ years** of experience in Machine Learning & Data Analytics  
-- 💼 **20+ years** in financial services, real estate, and capital markets  
-- 🥇 Kaggle contributor with medal-winning models  
-- 🔎 Expert in EDA, forecasting, dashboards & predictive modeling  
-- 💬 Proficient with Python, SQL, Tableau, pandas & scikit-learn  
-- 📫 Reach me at: [tasrinivass@gmail.com](mailto:tasrinivass@gmail.com)
+* 🎓 **7+ years** in Data Analytics, Engineering & Machine Learning
+* 💼 **20+ years** in financial services, banking operations, and capital markets
+* 🤖 Specialist in **Agentic AI workflows, RAG pipelines, and automated financial reconciliation/auditing**
+* 💬 Contact: [tasrinivass@gmail.com](mailto:tasrinivass@gmail.com)
 
 ---
 
 ### 🔧 Skills & Tools
-
-**Languages:** `Python` | `SQL` | `Excel` | `Power BI`  
-**Libraries & Tools:** `NumPy` | `pandas` | `matplotlib` | `seaborn` | `scikit-learn`  
-**Domains:** `Financial Analytics` | `Real Estate Data` | `Stock Market Prediction`  
+* **Languages & BI:** `Python` | `SQL` | `Excel` | `Power BI`
+* **GenAI & Agents:** `LangChain` | `LangGraph` | `Google ADK` | `RAG` | `MCP` | `Prompt Engineering`
+* **Vector DBs & Deploy:** `Qdrant` | `FAISS` | `Docker` | `Streamlit` | `GenAIOps` | `CI/CD`
+* **ML & Data:** `NumPy` | `pandas` | `scikit-learn` | `NLP` | `EDA` | `Anomaly Detection`
+* **Domains:** `Financial Reconciliation & Auditing` | `Banking & Capital Markets` | `Credit Risk Analytics`
 
 ---
 
 ### 📘 Certifications
-
-- 🛰️ *AI/ML for Geodata Analysis* – IIRS/ISRO (Sep 2024)  
-- 📊 *Data Analyst / Business Analyst* – ExcelR (Mar 2022)  
-- 🧠 *AI Masterclass* – ExcelR (Apr 2022)  
-- 🤖 *Machine Learning* – Tata Steel (Apr 2020)  
-- 💻 *Digital Marketing* – Accenture (Apr 2020)  
-- 🚘 *Electric Vehicle Design* – Pantechelearning (Jul 2022)
+* 🛰️ *AI/ML for Geodata Analysis* – IIRS/ISRO (Sep 2024)
+* 📊 *Data Analyst / Business Analyst* – ExcelR (Mar 2022)
+* 🧠 *AI Masterclass* – ExcelR (Apr 2022)
+* 🤖 *Machine Learning* – Tata Steel (Apr 2020)
+* 💻 *Digital Marketing* – Accenture (Apr 2020)
+* 🚘 *Electric Vehicle Design* – Pantechelearning (Jul 2022)
 
 ---
 
