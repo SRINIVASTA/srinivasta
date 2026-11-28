@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Appala Srinivas Tanakala</h1>
 
 <h3 align="center">
-  <img src="https://wikimedia.org" alt="India Flag" width="24" height="18" style="vertical-align:middle;" />
+  <img src="https://flagcdn.com" alt="India Flag" width="24" height="16" style="vertical-align:middle;" />
   🚀 <b>Senior AI/ML & GenAI Engineer</b> | 🧠 <b>Agentic AI + FinTech Architect</b> | 🌊 <b><a href="https://google.com" target="_blank" style="text-decoration: none; color: inherit;">Visakhapatnam, India</a></b>
 </h3>
 
