@@ -17,21 +17,23 @@
 ### 🧑‍💼 About Me
 * 🎓 **7+ years** in Data Analytics, Engineering & Machine Learning
 * 💼 **20+ years** in financial services, banking operations, and capital markets
-* 🤖 Specialist in **Agentic AI workflows, RAG pipelines, and automated financial reconciliation/auditing**
+* 🤖 Specialist in **Agentic AI workflows, RAG pipelines, Snowflake data apps, and automated financial reconciliation/auditing**
 * 💬 Contact: [tasrinivass@gmail.com](mailto:tasrinivass@gmail.com)
 
 ---
 
 ### 🔧 Skills & Tools
 * **Languages & BI:** `Python` | `SQL` | `Excel` | `Power BI`
+* **Cloud Data & Big Data:** `Snowflake Data Cloud (AWS / GCP / Azure)` | `Snowflake-Python Connectors` | `Apache [Spark / Airflow / Iceberg]`
 * **GenAI & Agents:** `LangChain` | `LangGraph` | `Google ADK` | `RAG` | `MCP` | `Prompt Engineering`
-* **Vector DBs & Deploy:** `Qdrant` | `FAISS` | `Docker` | `Streamlit` | `GenAIOps` | `CI/CD`
+* **Vector DBs & Deploy:** `Qdrant` | `FAISS` | `Streamlit` | `Docker` | `GitHub CI/CD` | `GenAIOps`
 * **ML & Data:** `NumPy` | `pandas` | `scikit-learn` | `NLP` | `EDA` | `Anomaly Detection`
 * **Domains:** `Financial Reconciliation & Auditing` | `Banking & Capital Markets` | `Credit Risk Analytics`
 
 ---
 
 ### 📘 Certifications
+* ❄️ *Snowflake Discover AI (Attendance)* – Snowflake (Jul 2026)
 * 🛰️ *AI/ML for Geodata Analysis* – IIRS/ISRO (Sep 2024)
 * 📊 *Data Analyst / Business Analyst* – ExcelR (Mar 2022)
 * 🧠 *AI Masterclass* – ExcelR (Apr 2022)
