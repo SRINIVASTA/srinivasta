@@ -43,6 +43,12 @@
 
 ---
 
+### 🏆 Highlights & Achievements
+* 🚀 **Google AI Studio Builder (2026)** – Shipped 11 AI apps (4 web apps) across 939+ agentic build steps ([View 2026 Builder Passport](https://aistudio.google.com/wrapped/c11cc7af-50ea-4428-b4a4-e83059088bc9))
+* 🥇 **Kaggle Notebooks Expert** – 2x Competition Bronze Medalist (*Santa 2024 Puzzle Challenge*, *Predict Podcast Listening Time*)
+* 🧠 **AI Research & Competitions** – Contributor to *AI Math Olympiad* & *Insurance Regression Arena*
+
+---
 ## 🔍 Projects I’m Proud Of  
 ## 🚀 Featured Streamlit Projects
 
