@@ -44,7 +44,9 @@
 ---
 
 ### 🏆 Highlights & Achievements
-* 🚀 **Google AI Studio Builder (2026)** – Shipped 11 AI apps (4 web apps) across 939+ agentic build steps ([View 2026 Builder Passport](https://aistudio.google.com/wrapped/c11cc7af-50ea-4428-b4a4-e83059088bc9))
+
+* 🚀 **Google AI Studio Builder (2026) – Passport I** – Shipped 18 AI apps (11 web apps, 3 Android apps) across 52 prompts, 1,459 agentic build steps, and 747.7K tokens ([View 2026 Builder Passport](https://aistudio.google.com/wrapped/73b2c11b-1189-4d09-80d0-081d85783f61))
+* 🚀 **Google AI Studio Builder (2026) – Passport II** – Shipped 11 AI apps (4 web apps) across 54 prompts, 939 agentic build steps, and 555.8K tokens ([View 2026 Builder Passport]([https://google.com](https://aistudio.google.com/wrapped/c11cc7af-50ea-4428-b4a4-e83059088bc9)))
 * 🥇 **Kaggle Notebooks Expert** – 2x Competition Bronze Medalist (*Santa 2024 Puzzle Challenge*, *Predict Podcast Listening Time*)
 * 🧠 **AI Research & Competitions** – Contributor to *AI Math Olympiad* & *Insurance Regression Arena*
 
