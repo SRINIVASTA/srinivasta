@@ -64,7 +64,7 @@ Autonomous Command Center for Global Business Migrations! 🌐 Features an Autom
 Autonomous Agent for Financial Auditing! 📊 Features a PDF-to-CSV Table Engine 🛠️, Dynamic Charting 📈, and RAG-powered Deep-Dive Analysis to automate manual document processing! 🤖💼
 
 ### 📈 [📊 Moder 4C's Dynamic Policy Engine 🏗️](https://moder-4c-s-dynamic-policy-engine-am7fzqxlcyxmxyqxsfpugp.streamlit.app/)  
-Custom-built decision framework for Moder's US Mortgage division. Features interactive Policy Handlers ⚙️, 3D Underwriting Analytics 📈, and automated 4C's Audit Logging ⚖️ for high-volume night-shift operations. 🌙🚀
+Enterprise Policy-as-Code mortgage underwriting & regulatory audit platform (`FNMA-4C-2026.1`) built for Moder's US Mortgage division. Features a vectorized NumPy 4C's waterfall engine with **ECOA / Regulation B Adverse Action Codes**, a **Model Context Protocol (MCP SDK v2) tool server** with Human-in-the-Loop (HITL) escalation gates, **FINOS CALM 1.0** architecture-as-code governance, SQLAlchemy audit persistence, and a zero-hallucination **Gemini 2.5 Flash** risk copilot. ⚖️🤖
 
 ### 📈 [🚀 CreditPulse-AI Dashboard](https://creditpulse-ai-ow7sdnqsrbt6yf4ddtrxmc.streamlit.app/)  
 Autonomous AI risk engine for credit portfolios! 💳 Features a Live Policy Sandbox 🛠️, 3D Health Analytics 📊, and Real-Time Grading (Bad 🔴 to Excellent 💎) to automate financial auditing! 🤖⚖️
