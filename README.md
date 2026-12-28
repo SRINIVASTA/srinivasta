@@ -157,7 +157,10 @@ Interactive dashboard for analyzing trends and performance of Nifty 50 stocks us
 - [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tasrinivass@gmail.com)  
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srinivasta)
 - [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=website&logoColor=white)](https://srinivasta.github.io)
+- [![Credly](https://shields.io)](https://www.credly.com/badges/7e472800-5af4-46bd-aaeb-5c33a1c3a502/)
+- [![Google Developer](https://shields.io)](https://g.dev/srinivasta)
 
 ---
+
 
 > 💡 *“Bridging two decades of financial wisdom with modern AI to deliver real-world, data-powered solutions.”*
