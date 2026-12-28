@@ -46,7 +46,7 @@
 
 * 🚀 **Google AI Studio Builder (2026) – Passport I** – Shipped 18 AI apps (11 web apps, 3 Android apps) across 52 prompts, 1,459 agentic build steps, and 747.7K tokens ([View 2026 Builder Passport](https://aistudio.google.com/wrapped/73b2c11b-1189-4d09-80d0-081d85783f61))
 * 🚀 **Google AI Studio Builder (2026) – Passport II** – Shipped 11 AI apps (4 web apps) across 54 prompts, 939 agentic build steps, and 555.8K tokens ([View 2026 Builder Passport](https://aistudio.google.com/wrapped/c11cc7af-50ea-4428-b4a4-e83059088bc9))
-* * ☁️ **Google Cloud Skills & Agentic AI** – Completed *Create Your First Gemini Application* & *Build Collaborative Multi-Agent Systems with ADK & MCP* ([View Google Skills Profile](https://www.skills.google/public_profiles/df505407-b4df-4ab0-b3c0-9aa9e65f3950))
+* ☁️ **Google Cloud Skills & Agentic AI** – Completed *Create Your First Gemini Application* & *Build Collaborative Multi-Agent Systems with ADK & MCP* ([View Google Skills Profile](https://www.skills.google/public_profiles/df505407-b4df-4ab0-b3c0-9aa9e65f3950))
 * 🏅 **Google Developer Program** – Earned *Arcade - GEAR* & *Gemini Agent Ready* badges ([View Google Developer Profile](https://g.dev/srinivasta))
 * ☁️ **Google Cloud Certified Skill Badge** – *Create Your First Gemini Application* ([View on Credly](https://www.credly.com/badges/7e472800-5af4-46bd-aaeb-5c33a1c3a502/))
 * 🥇 **Kaggle Notebooks Expert** – 2x Competition Bronze Medalist (*Santa 2024 Puzzle Challenge*, *Predict Podcast Listening Time*)
