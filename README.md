@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Appala Srinivas Tanakala</h1>
 
 <h3 align="center">
-  🇮🇳 🚀 <b>Senior AI/ML & GenAI Engineer</b> | 🧠 <b>Agentic AI + FinTech Architect</b> | 🌊 <a href="https://google.com" target="_blank">Visakhapatnam, India</a>
+  🇮🇳 🚀 <b>Senior AI/ML & GenAI Engineer</b> | 🧠 <b>Agentic AI + FinTech Architect</b> | 🌊 <a href="https://www.google.com/maps/place/Visakhapatnam,+Andhra+Pradesh/@17.7288811,83.2867459,13z/data=!3m1!4b1!4m6!3m5!1s0x3a39431389e6973f:0x92d9c20395498468!8m2!3d17.7343219!4d83.3129841!16zL20vMDFqbXBm?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">Visakhapatnam, India</a>
 </h3>
 
 
